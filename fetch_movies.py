@@ -26,7 +26,7 @@ def discover(media, year, page):
                **{f"{date_field}.gte": f"{year}-01-01", f"{date_field}.lte": f"{year}-12-31"},
                include_adult="false", include_video="false")["results"]
 
-def normalize(item, media):
+def normalize(item, media, now_playing_ids=None):
     tid = item["id"]
     detail = get(f"/{media}/{tid}", append_to_response="external_ids,videos,watch/providers")
     date = detail.get("release_date") or detail.get("first_air_date") or ""
@@ -91,7 +91,7 @@ def main():
     output = []
     for index, ((media, _), item) in enumerate(found.items(), 1):
         try:
-            output.append(normalize(item, media))
+            output.append(normalize(item, media, now_playing_ids))
         except requests.RequestException as exc:
             print(f"Detail warning {media}/{item['id']}: {exc}")
         if index % 25 == 0: print(f"Enriched {index}/{len(found)}")
