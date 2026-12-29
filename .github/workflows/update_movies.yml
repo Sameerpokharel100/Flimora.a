@@ -1,6 +1,11 @@
 name: Update movie catalog
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "fetch_movies.py"
+      - ".github/workflows/update_movies.yml"
   schedule:
     - cron: "0 2 * * *"
 permissions:
