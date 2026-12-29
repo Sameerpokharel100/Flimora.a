@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "980002112583",
+    "project_id": "prayan-pharmacy-daily-cash",
+    "storage_bucket": "prayan-pharmacy-daily-cash.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:980002112583:android:67cc1136946493a93e9d62",
+        "android_client_info": {
+          "package_name": "com.flimora.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "980002112583-ju5lo9hceg3u91i9720kpt45d3099oii.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtnoW4R-1HDVt6clUcsA-eXmBFcAWpHl8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "980002112583-ju5lo9hceg3u91i9720kpt45d3099oii.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
